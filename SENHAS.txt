@@ -1,0 +1,22 @@
+******SQL SERVER*******
+
+AUTENTICAÇÃO DO WINDOWS
+
+****MY SQL*****
+
+USER: root
+SENHA: alunofatec
+
+*****VM Linux Mint****
+
+usuário: fatec
+senha: alunofatec
+
+****VM Windows Server*****
+
+usuário Administrator
+senha Alun0F@tec
+
+****Jenkins*****
+usuario: admin
+senha: 8f307e6714ec475b8cd59915c742ce7c

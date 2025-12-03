@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">prep3palomaqpinheiro</string>
+    <string name="valorini">Digite o N de termos (1 à 19)</string>
+    <string name="valorfi">H =</string>
+    <string name="Calcular">Calcular</string>
+    <string name="titulo">Cálculo da Série H</string>
+</resources>
